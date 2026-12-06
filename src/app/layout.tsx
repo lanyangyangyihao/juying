@@ -4,11 +4,11 @@ import { Providers } from '@/components/providers';
 
 export const metadata: Metadata = {
   title: {
-    default: '聚影 - 免费在线视频搜索与观看平台',
-    template: '%s - 聚影',
+    default: '懒羊羊的电影院',
+          template: '%s - 懒羊羊的电影院',
   },
   description:
-    '聚影是一个免费的在线视频搜索平台，无广告、安全，提供来自多个视频源的内容搜索与观看服务，无需注册即可使用。',
+    '懒羊羊的电影院是一个免费的在线视频搜索平台，无广告、安全，提供来自多个视频源的内容搜索与观看服务，无需注册即可使用。',
   manifest: '/manifest.webmanifest',
   // 只声明单张 512 时，抓取端只能拿大图缩放，小尺寸下易糊、看起来「没填满」。
   icons: {
