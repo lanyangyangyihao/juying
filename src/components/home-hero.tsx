@@ -21,7 +21,7 @@ export function HomeHero({ eyebrow, title, subtitle, items, searchSlot, onPick, 
 
   return (
     <section
-      aria-label="聚影推荐"
+      aria-label="懒羊羊的电影院推荐"
       className="relative mb-6 overflow-hidden rounded-2xl border border-line bg-surface"
     >
       <div
