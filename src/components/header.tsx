@@ -51,10 +51,10 @@ export function Header({ showSearch = false }: { showSearch?: boolean }) {
               <Icon name="chevronLeft" className="w-5 h-5" />
             </button>
           )}
-          <Link href="/" aria-label="聚影 首页" className="flex items-center gap-2 shrink-0">
+          <Link href="/" aria-label="懒羊羊的电影院 首页" className="flex items-center gap-2 shrink-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/icons/icon-512.png" alt="聚影" className="w-7 h-7 rounded-lg" />
-            <span className="hidden sm:inline text-sm font-bold tracking-[0.08em] text-content">聚影</span>
+            <img src="/icons/icon-512.png" alt="懒羊羊的电影院" className="w-7 h-7 rounded-lg" />
+            <span className="hidden sm:inline text-sm font-bold tracking-[0.08em] text-content">懒羊羊的电影院</span>
           </Link>
 
           <nav className="hidden sm:flex items-center gap-1 ml-3">
