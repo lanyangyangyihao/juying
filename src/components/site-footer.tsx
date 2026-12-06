@@ -8,7 +8,7 @@ export function SiteFooter() {
   return (
     <footer className="border-t border-line py-4">
       <p className="text-center text-xs text-faint">
-        聚影{version ? ` v${version}` : ''}
+        懒羊羊的电影院{version ? ` v${version}` : ''}
         {' · '}
         AGPL-3.0 License
       </p>
